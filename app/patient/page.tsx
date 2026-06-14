@@ -84,7 +84,7 @@ export default function PatientPage() {
     {
       name: "Dr Sharma",
       specialization: "Cardiologist",
-      avgTime: "8 mins",
+      avgTime: "12 mins",
     },
     {
       name: "Dr Mehta",
@@ -94,11 +94,11 @@ export default function PatientPage() {
     {
       name: "Dr Rao",
       specialization: "General Physician",
-      avgTime: "6 mins",
+      avgTime: "8 mins",
     },
   ];
   const doctorConsultationTimes: any = {
-    "Dr Sharma": 9,
+    "Dr Sharma": 12,
     "Dr Mehta": 10,
     "Dr Rao": 8,
   };
